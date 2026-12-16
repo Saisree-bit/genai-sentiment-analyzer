@@ -1,0 +1,20 @@
+
+# Customer Review Sentiment Analyzer
+
+import json
+
+# Customer information
+customer = {
+    "name": "Sam",
+    "review": "The delivery is late but the product is good"
+}
+
+# Display customer information
+print("Customer Name:", customer["name"])
+print("Customer Review:", customer["review"])
+
+# Convert Python dictionary into JSON
+result = json.dumps(customer, indent=4)
+
+print("\nJSON Output:")
+print(result)

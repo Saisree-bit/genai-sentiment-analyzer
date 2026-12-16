@@ -1,0 +1,16 @@
+
+# Python cache files
+__pycache__/
+*.pyc
+
+# Environment and secret files
+.env
+.env.*
+
+# Virtual environments
+venv/
+.venv/
+
+# Log files
+*.log
+test_openai.py
