@@ -73,3 +73,12 @@ The product is excellent but delivery is late.
 
 ## Project Purpose
 This project demonstrates how Python can interact with a locally running LLM to perform customer review analysis without requiring a paid AI API.
+
+
+## Author
+
+**Saisree**
+
+GitHub: [@Saisree-bit](https://github.com/Saisree-bit)
+
+This project was developed as part of my Generative AI learning journey.
